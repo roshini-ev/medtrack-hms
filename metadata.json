@@ -1,0 +1,6 @@
+{
+  "name": "MedTrack HMS - Hospital Resource Allocation & Monitoring",
+  "description": "A clean, practical Hospital Resource Allocation and Monitoring System for managing beds, medical staff, equipment, medicine stock, and patient records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
